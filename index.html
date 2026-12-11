@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111318">
+  <meta name="description" content="Gitarrskolan – lär dig gitarr från grunden med ackord, tabulatur, övningar och låtar.">
+  <title>Gitarrskolan – lär dig spela</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#hem"><span class="brand-mark">♫</span> GITARR<span>SKOLAN</span></a>
+  <button class="menu-button" id="menuButton" aria-label="Öppna meny">☰</button>
+  <nav id="nav">
+    <a href="#kom-igang">Kom igång</a><a href="#ackord">Ackord</a><a href="#lektioner">Lektioner</a>
+    <a href="#latar">Låtbibliotek</a><a href="#traning">Träna</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="hem">
+  <div class="hero-copy">
+    <p class="eyebrow">DIN RESA BÖRJAR HÄR</p>
+    <h1>Från första ackordet<br><em>till första riffet.</em></h1>
+    <p class="lead">En tydlig, kostnadsfri gitarrskola på svenska. Lär dig i din egen takt – oavsett om du drömmer om akustiska visor eller tunga metalriff.</p>
+    <div class="hero-actions"><a class="button primary" href="#kom-igang">Börja lära dig</a><a class="button secondary" href="#latar">Hitta en låt</a></div>
+    <div class="hero-note">🎸 Inga förkunskaper behövs</div>
+  </div>
+  <div class="hero-art" aria-label="Illustration av elgitarr"><div class="glow"></div><div class="guitar">🎸</div><div class="art-caption">PLAY LOUD. LEARN EASY.</div></div>
+</section>
+
+<section class="stats">
+  <div><strong>0 → 1</strong><span>Vi börjar från noll</span></div>
+  <div><strong>10 min</strong><span>Räcker för dagens övning</span></div>
+  <div><strong>Alla nivåer</strong><span>Bygg vidare steg för steg</span></div>
+</section>
+
+<section class="section" id="kom-igang">
+  <div class="section-heading"><p class="eyebrow">FÖRSTA STEGEN</p><h2>Kom igång med gitarren</h2><p>Ta en sak i taget. Det viktigaste i början är att spela lite och ofta.</p></div>
+  <div class="cards three">
+    <article class="card"><span class="number">01</span><h3>Lär känna gitarren</h3><p>En vanlig gitarr har sex strängar. Den tjockaste är den lägsta tonen och den tunnaste den högsta.</p><div class="string-list"><span>6 – E (tjockast)</span><span>5 – A</span><span>4 – D</span><span>3 – G</span><span>2 – B</span><span>1 – E (tunnast)</span></div></article>
+    <article class="card"><span class="number">02</span><h3>Stäm gitarren</h3><p>Standardstämning från tjockaste till tunnaste strängen:</p><div class="tuning">E&nbsp; A&nbsp; D&nbsp; G&nbsp; B&nbsp; E</div><p class="small">Använd en kromatisk stämapparat eller en gitarrstämmar-app. Stäm lugnt och vrid försiktigt.</p></article>
+    <article class="card"><span class="number">03</span><h3>Öva utan stress</h3><p>Tryck strax bakom bandet, inte mitt på metallbandet. Spela varje sträng separat och lyssna efter rena toner.</p><div class="tip">Tips: ömma fingertoppar är vanligt i början. Ta pauser och öka speltiden gradvis.</div></article>
+  </div>
+</section>
+
+<section class="section dark-section" id="ackord">
+  <div class="section-heading"><p class="eyebrow">DIN FÖRSTA VERKTYGSLÅDA</p><h2>De första ackorden</h2><p>Välj ett ackord för att se hur du placerar fingrarna. X betyder att strängen inte ska spelas, O betyder lös sträng.</p></div>
+  <div class="chord-layout">
+    <div class="chord-picker" id="chordPicker" aria-label="Välj ackord"></div>
+    <div class="chord-display">
+      <div><p class="eyebrow">ACKORDET</p><h3 id="chordName">Em – E-moll</h3><p id="chordDesc">Ett av de enklaste ackorden att börja med.</p></div>
+      <div id="chordDiagram" class="diagram"></div>
+      <p class="small" id="chordTip">Använd långfingret och ringfingret. Spela alla sex strängar.</p>
+    </div>
+  </div>
+  <div class="chord-foot">Fingernummer: 1 = pekfinger · 2 = långfinger · 3 = ringfinger · 4 = lillfinger</div>
+</section>
+
+<section class="section" id="lektioner">
+  <div class="section-heading"><p class="eyebrow">LÄR DIG I RÄTT ORDNING</p><h2>Lektioner från nybörjare och vidare</h2><p>Följ ordningen eller välj det du är nyfiken på.</p></div>
+  <div class="lesson-list" id="lessonList"></div>
+</section>
+
+<section class="section practice-section" id="traning">
+  <div class="section-heading"><p class="eyebrow">DAGLIG TRÄNING</p><h2>Öva med metronom</h2><p>Håll ett jämnt tempo. Börja långsamt och höj takten när det känns bekvämt.</p></div>
+  <div class="metronome card">
+    <div class="tempo"><span id="bpm">80</span><small>BPM</small></div>
+    <input id="tempoSlider" type="range" min="40" max="200" value="80" aria-label="Tempo i slag per minut">
+    <div class="tempo-actions"><button class="button primary" id="metroToggle">Starta metronom</button><button class="button secondary" id="tapButton">Knacka tempo</button></div>
+    <p class="small" id="metroStatus" aria-live="polite">Redo när du är det.</p>
+  </div>
+</section>
+
+<section class="section songs-section" id="latar">
+  <div class="section-heading"><p class="eyebrow">HITTA NÅGOT ATT SPELA</p><h2>Låtbiblioteket</h2><p>Sök, filtrera och hitta en låt som passar din nivå. Biblioteket är byggt för att kunna växa till tusentals poster.</p></div>
+  <div class="library-tools">
+    <input id="songSearch" type="search" placeholder="Sök låt, artist eller ackord…" aria-label="Sök låtar">
+    <select id="genreFilter" aria-label="Filtrera genre"><option value="">Alla genrer</option><option>Rock</option><option>Metal</option><option>Pop</option><option>Blues</option><option>Folk</option><option>Visa</option><option>Övningslåt</option></select>
+    <select id="levelFilter" aria-label="Filtrera nivå"><option value="">Alla nivåer</option><option>Nybörjare</option><option>Medel</option></select>
+  </div>
+  <div class="song-count" id="songCount"></div>
+  <div class="song-grid" id="songGrid"></div>
+  <p class="copyright-note"><strong>Om låtarna:</strong> Fullständig upphovsrättsskyddad tabulatur, noter och text återges inte här utan tillstånd. Biblioteket innehåller egna övningslåtar och traditionella/public domain-exempel. För kommersiella låtar kan du lägga till en länk till en auktoriserad not- eller tabulaturkälla när du har kontrollerat rättigheterna.</p>
+</section>
+</main>
+
+<footer><div class="brand">♫ GITARR<span>SKOLAN</span></div><p>Byggd för att göra gitarr enkelt, roligt och tillgängligt.</p><p class="small">Gratis att använda och vidareutveckla. © Gitarrskolan</p></footer>
+<script src="app.js"></script>
+</body>
+</html>
